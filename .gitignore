@@ -1,0 +1,21 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 编辑器配置
+.idea/
+.vscode/
+*.swp
+
+# 模型权重文件 (可选，建议忽略)
+*.pt
+*.onnx
+
+# 日志文件
+*.log
