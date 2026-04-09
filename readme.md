@@ -52,4 +52,4 @@ pause
 ## 🤝 贡献与交流
 如果你有更好的想法（比如增加坐姿提醒功能），欢迎提交 Pull Request 或 Issue！
 
-Author: Xuning52
+Author: xuning52
